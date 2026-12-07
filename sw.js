@@ -1,5 +1,5 @@
 // Recordá cambiar la versión (ej: v2, v3) cada vez que modifiques tu index.html
-const CACHE_NAME = "lista-numeros-cache-v2"; 
+const CACHE_NAME = "lista-numeros-cache-v3"; 
 
 const urlsToCache = [
     "./",
