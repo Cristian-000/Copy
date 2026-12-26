@@ -111,6 +111,10 @@
         <ul id="phonesList">
             <!-- Lista de teléfonos -->
         </ul>
+        <h2>Ventas Fiestas 2026</h2>
+        <ul id="ventasList">
+            <!-- Lista de teléfonos -->
+        </ul>
     </div>
 
     <script>
@@ -138,6 +142,15 @@
             { title: "RUT", number: "100766020017" },
             { title: "Emergencia", number: "911" },
         ];
+        
+        const ventas = [
+            { title: "Ventas", number: "24 $190 / 25 $40" },
+            
+            { title: "Bichos 24", number: "15 Corderos / 0 lechones" },
+            
+        ];
+
+        
 
         // Función para cargar listas dinámicamente
         function loadList(data, listId) {
@@ -199,6 +212,7 @@ function showTemporaryMessage(message) {
 
         loadList(bankAccounts, 'bankAccountsList');
         loadList(phones, 'phonesList');
+        loadList(ventas, 'ventasList');
     </script>
     <script>
     if ("serviceWorker" in navigator) {
